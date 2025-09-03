@@ -3,19 +3,11 @@
 ## 📌 Description
 
 Cette application web permet de **prédire si une personne est diabétique ou non** à partir de données médicales simples. Elle utilise **XGBoost**, un algorithme de machine learning puissant, et est déployée avec **Streamlit** pour une interface intuitive et accessible.
-Au départ, j'ai utilisé un modèle SVM (Support Vector Machine) avec un noyau linéaire. Les performances étaient les suivantes :
-
-🎯 Précision entraînement (train) : 78%
-
-🧪 Précision test : 77%
+Au départ, j'ai utilisé un modèle SVM (Support Vector Machine) avec un noyau linéaire. 
 
 Bien que ces résultats soient acceptables, j'ai souhaité optimiser le modèle pour obtenir de meilleures performances d'apprentissage.
 
-J'ai donc expérimenté un algorithme plus robuste : XGBoost (Extreme Gradient Boosting), en conservant les mêmes données et la même méthode de standardisation. Résultat :
-
-✅ Précision entraînement : 88%
-
-🧪 Précision test : toujours 77%
+J'ai donc expérimenté un algorithme plus robuste : XGBoost (Extreme Gradient Boosting), en conservant les mêmes données et la même méthode de standardisation. 
 
 👉 Cela signifie que le modèle XGBoost apprend mieux sur les données sans pour autant suradapter (overfitting), car la précision test reste stable.
 
